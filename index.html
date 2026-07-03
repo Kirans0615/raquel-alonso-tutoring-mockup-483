@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raquel Alonso Tutoring | Private Spanish Lessons in Bethesda, MD</title>
+<meta name="description" content="Private Spanish lessons in Bethesda, MD from a teacher with 20+ years of experience instructing U.S. government officials. Programs for children, teens, adults, and professionals.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%239C3B1F'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23FBF2E4' text-anchor='middle'%3ERA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Karla:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --font-display: 'Fraunces', serif;
+    --font-body: 'Karla', sans-serif;
+
+    --color-cream: #FBF2E4;
+    --color-cream-deep: #F3E2C7;
+    --color-white: #FFFDF9;
+    --color-ink: #2C1810;
+    --color-ink-soft: #5B4436;
+    --color-terracotta: #C4502E;
+    --color-terracotta-dark: #9C3B1F;
+    --color-gold: #D9A441;
+    --color-gold-soft: #EAC873;
+    --color-olive: #6E7A4F;
+
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 16px;
+    --space-4: 24px;
+    --space-5: 32px;
+    --space-6: 48px;
+    --space-7: 64px;
+    --space-8: 96px;
+    --space-9: 128px;
+
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 28px;
+
+    --shadow-soft: 0 12px 32px -16px rgba(44, 24, 16, 0.28);
+    --shadow-strong: 0 24px 48px -20px rgba(44, 24, 16, 0.35);
+
+    --ease: cubic-bezier(0.16, 1, 0.3, 1);
+    --dur-fast: 200ms;
+    --dur-med: 320ms;
+  }
+
+  *, *::before, *::after{ box-sizing: border-box; }
+  html{ scroll-behavior: smooth; }
+  body{
+    margin: 0;
+    font-family: var(--font-body);
+    background: var(--color-cream);
+    color: var(--color-ink);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  img{ max-width: 100%; display: block; }
+
+  h1, h2, h3, h4{
+    font-family: var(--font-display);
+    font-weight: 600;
+    line-height: 1.12;
+    margin: 0 0 var(--space-3);
+    color: var(--color-ink);
+    letter-spacing: -0.01em;
+  }
+  p{ margin: 0 0 var(--space-3); }
+  a{ color: var(--color-terracotta-dark); }
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible{
+    outline: 3px solid var(--color-olive);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  .container{
+    width: 100%;
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 0 var(--space-4);
+  }
+
+  .skip-link{
+    position: absolute;
+    left: var(--space-3);
+    top: -60px;
+    background: var(--color-ink);
+    color: var(--color-cream);
+    padding: var(--space-2) var(--space-4);
+    border-radius: var(--radius-sm);
+    z-index: 1000;
+    transition: top var(--dur-fast) var(--ease);
+  }
+  .skip-link:focus{ top: var(--space-3); }
+
+  /* ===== NAV ===== */
+  .site-header{
+    position: sticky;
+    top: 0;
+    z-index: 500;
+    background: rgba(251, 242, 228, 0.88);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(44, 24, 16, 0.08);
+    transition: padding var(--dur-med) var(--ease), box-shadow var(--dur-med) var(--ease);
+  }
+  .site-header.is-scrolled{ box-shadow: 0 8px 24px -18px rgba(44,24,16,0.4); }
+  .nav-inner{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-4) 0;
+    transition: padding var(--dur-med) var(--ease);
+  }
+  .site-header.is-scrolled .nav-inner{ padding: var(--space-2) 0; }
+
+  .wordmark{
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    text-decoration: none;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: clamp(1.05rem, 1rem + 0.4vw, 1.3rem);
+    color: var(--color-ink);
+    white-space: nowrap;
+  }
+  .wordmark .monogram{
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(155deg, var(--color-terracotta), var(--color-terracotta-dark));
+    color: var(--color-cream);
+    font-size: 1rem;
+    flex-shrink: 0;
+  }
+
+  .nav-links{
+    display: flex;
+    align-items: center;
+    gap: var(--space-6);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .nav-links a{
+    color: var(--color-ink-soft);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    position: relative;
+    padding: var(--space-1) 0;
+  }
+  .nav-links a::after{
+    content: "";
+    position: absolute;
+    left: 0; bottom: -4px;
+    width: 100%;
+    height: 2px;
+    background: var(--color-terracotta);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform var(--dur-fast) var(--ease);
+  }
+  .nav-links a:hover::after, .nav-links a:focus-visible::after{ transform: scaleX(1); }
+  .nav-links a:hover, .nav-links a:focus-visible{ color: var(--color-ink); }
+
+  .nav-cta{
+    background: var(--color-terracotta-dark);
+    color: var(--color-cream) !important;
+    padding: var(--space-2) var(--space-4);
+    border-radius: 999px;
+    font-weight: 700;
+  }
+  .nav-cta::after{ display: none; }
+  .nav-cta:hover{ background: var(--color-ink); }
+
+  .hamburger{
+    display: none;
+    width: 44px;
+    height: 44px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    position: relative;
+    flex-shrink: 0;
+  }
+  .hamburger span{
+    position: absolute;
+    left: 8px;
+    right: 8px;
+    height: 2px;
+    background: var(--color-ink);
+    border-radius: 2px;
+    transition: transform var(--dur-med) var(--ease), opacity var(--dur-fast) var(--ease), top var(--dur-med) var(--ease);
+  }
+  .hamburger span:nth-child(1){ top: 15px; }
+  .hamburger span:nth-child(2){ top: 22px; }
+  .hamburger span:nth-child(3){ top: 29px; }
+  .hamburger[aria-expanded="true"] span:nth-child(1){ top: 22px; transform: rotate(45deg); }
+  .hamburger[aria-expanded="true"] span:nth-child(2){ opacity: 0; }
+  .hamburger[aria-expanded="true"] span:nth-child(3){ top: 22px; transform: rotate(-45deg); }
+
+  /* ===== HERO ===== */
+  .hero{
+    position: relative;
+    padding: var(--space-9) 0 var(--space-8);
+    overflow: hidden;
+  }
+  .hero-bg{
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+      radial-gradient(ellipse 60% 50% at 85% 8%, rgba(217, 164, 65, 0.35), transparent 60%),
+      radial-gradient(ellipse 55% 45% at 8% 95%, rgba(196, 80, 46, 0.18), transparent 60%);
+  }
+  .hero-tiles{
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    opacity: 0.5;
+    background-image: radial-gradient(circle at 2px 2px, rgba(156,59,31,0.12) 1.6px, transparent 0);
+    background-size: 28px 28px;
+    mask-image: linear-gradient(to bottom, black, transparent 85%);
+  }
+  .hero-grid{
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: var(--space-8);
+    align-items: center;
+  }
+  .eyebrow{
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-size: 0.78rem;
+    color: var(--color-terracotta-dark);
+    background: rgba(196, 80, 46, 0.1);
+    padding: var(--space-1) var(--space-3);
+    border-radius: 999px;
+    margin-bottom: var(--space-4);
+  }
+  .hero h1{
+    font-size: clamp(2.4rem, 1.8rem + 3vw, 4rem);
+    max-width: 15ch;
+  }
+  .hero h1 em{
+    font-style: italic;
+    color: var(--color-terracotta-dark);
+  }
+  .hero-sub{
+    font-size: clamp(1.05rem, 1rem + 0.4vw, 1.25rem);
+    color: var(--color-ink-soft);
+    max-width: 52ch;
+    margin-bottom: var(--space-5);
+  }
+  .hero-actions{
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-bottom: var(--space-6);
+  }
+
+  .btn{
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-3) var(--space-5);
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 1rem;
+    text-decoration: none;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: transform var(--dur-fast) var(--ease), box-shadow var(--dur-fast) var(--ease), background var(--dur-fast) var(--ease);
+    font-family: var(--font-body);
+  }
+  .btn-primary{
+    background: var(--color-terracotta-dark);
+    color: var(--color-cream);
+    box-shadow: var(--shadow-soft);
+  }
+  .btn-primary:hover{ transform: translateY(-3px); box-shadow: var(--shadow-strong); background: var(--color-ink); }
+  .btn-ghost{
+    background: transparent;
+    color: var(--color-ink);
+    border-color: rgba(44,24,16,0.25);
+  }
+  .btn-ghost:hover{ border-color: var(--color-ink); transform: translateY(-3px); }
+
+  .hero-trust{
+    display: flex;
+    gap: var(--space-6);
+    flex-wrap: wrap;
+  }
+  .hero-trust div{ min-width: 120px; }
+  .hero-trust strong{
+    display: block;
+    font-family: var(--font-display);
+    font-size: clamp(1.5rem, 1.3rem + 0.7vw, 2rem);
+    color: var(--color-terracotta-dark);
+  }
+  .hero-trust span{ font-size: 0.85rem; color: var(--color-ink-soft); }
+
+  .hero-card{
+    position: relative;
+    background: var(--color-white);
+    border-radius: var(--radius-lg);
+    padding: var(--space-6);
+    box-shadow: var(--shadow-strong);
+    border: 1px solid rgba(44,24,16,0.06);
+  }
+  .hero-card::before{
+    content: "";
+    position: absolute;
+    top: -18px;
+    right: -18px;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: var(--color-gold);
+    z-index: -1;
+    opacity: 0.7;
+    animation: float 7s ease-in-out infinite;
+  }
+  .hero-card h3{
+    font-size: 1.3rem;
+    margin-bottom: var(--space-4);
+  }
+  .hero-quote{
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 1.2rem;
+    color: var(--color-ink);
+    margin-bottom: var(--space-4);
+    position: relative;
+    padding-left: var(--space-4);
+    border-left: 3px solid var(--color-gold);
+  }
+  .hero-card-name{
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+  }
+  .avatar{
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: var(--color-cream);
+    font-family: var(--font-display);
+    font-weight: 600;
+    flex-shrink: 0;
+  }
+  .avatar-1{ background: var(--color-olive); }
+  .avatar-2{ background: var(--color-terracotta); }
+  .avatar-3{ background: var(--color-gold); color: var(--color-ink); }
+
+  @keyframes float{
+    0%, 100%{ transform: translateY(0) rotate(0deg); }
+    50%{ transform: translateY(-14px) rotate(8deg); }
+  }
+
+  /* ===== SECTION GENERIC ===== */
+  section{ padding: var(--space-8) 0; }
+  .section-head{
+    max-width: 62ch;
+    margin: 0 auto var(--space-7);
+    text-align: center;
+  }
+  .section-head h2{ font-size: clamp(1.9rem, 1.5rem + 1.6vw, 2.8rem); }
+  .section-head p{ color: var(--color-ink-soft); font-size: 1.1rem; }
+  .section-alt{ background: var(--color-cream-deep); }
+
+  /* ===== STORY ===== */
+  .story-grid{
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: var(--space-8);
+    align-items: center;
+  }
+  .story-visual{
+    position: relative;
+    aspect-ratio: 4/5;
+    border-radius: var(--radius-lg);
+    background: linear-gradient(155deg, var(--color-terracotta) 0%, var(--color-terracotta-dark) 60%, var(--color-ink) 130%);
+    overflow: hidden;
+    box-shadow: var(--shadow-strong);
+  }
+  .story-visual .motif{
+    position: absolute;
+    inset: 0;
+    opacity: 0.35;
+    background-image:
+      radial-gradient(circle, transparent 58%, rgba(251,242,228,0.5) 60%, transparent 62%),
+      radial-gradient(circle, transparent 58%, rgba(251,242,228,0.5) 60%, transparent 62%);
+    background-size: 90px 90px;
+    background-position: 0 0, 45px 45px;
+  }
+  .story-visual .badge{
+    position: absolute;
+    left: var(--space-5);
+    bottom: var(--space-5);
+    right: var(--space-5);
+    background: rgba(44,24,16,0.55);
+    backdrop-filter: blur(6px);
+    color: var(--color-cream);
+    padding: var(--space-4);
+    border-radius: var(--radius-md);
+  }
+  .story-visual .badge strong{ display: block; font-family: var(--font-display); font-size: 1.5rem; }
+  .story-visual .badge span{ font-size: 0.85rem; opacity: 0.85; }
+
+  .story-body h2{ font-size: clamp(1.9rem, 1.5rem + 1.6vw, 2.6rem); }
+  .story-body p{ color: var(--color-ink-soft); font-size: 1.05rem; }
+  .story-list{
+    list-style: none;
+    margin: var(--space-5) 0 0;
+    padding: 0;
+    display: grid;
+    gap: var(--space-3);
+  }
+  .story-list li{
+    display: flex;
+    gap: var(--space-3);
+    align-items: flex-start;
+    font-weight: 600;
+    color: var(--color-ink);
+  }
+  .story-list svg{ flex-shrink: 0; margin-top: 3px; color: var(--color-olive); }
+
+  /* ===== PROGRAMS ===== */
+  .programs-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-5);
+  }
+  .program-card{
+    background: var(--color-white);
+    border-radius: var(--radius-md);
+    padding: var(--space-5);
+    box-shadow: var(--shadow-soft);
+    border-top: 4px solid var(--color-terracotta);
+    transition: transform var(--dur-med) var(--ease), box-shadow var(--dur-med) var(--ease);
+    display: flex;
+    flex-direction: column;
+  }
+  .program-card:nth-child(2){ border-top-color: var(--color-gold); }
+  .program-card:nth-child(3){ border-top-color: var(--color-olive); }
+  .program-card:nth-child(4){ border-top-color: var(--color-terracotta-dark); }
+  .program-card:hover{ transform: translateY(-8px); box-shadow: var(--shadow-strong); }
+  .program-icon{
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--color-cream-deep);
+    color: var(--color-terracotta-dark);
+    margin-bottom: var(--space-4);
+  }
+  .program-card h3{ font-size: 1.25rem; }
+  .program-card p{ color: var(--color-ink-soft); font-size: 0.96rem; flex-grow: 1; }
+  .program-tag{
+    align-self: flex-start;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--color-terracotta-dark);
+    background: rgba(196,80,46,0.1);
+    padding: 2px var(--space-2);
+    border-radius: 6px;
+    margin-top: var(--space-3);
+  }
+
+  /* ===== METHOD ===== */
+  .method-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-5);
+    counter-reset: step;
+  }
+  .step-card{ position: relative; padding-top: var(--space-6); }
+  .step-card::before{
+    counter-increment: step;
+    content: counter(step, decimal-leading-zero);
+    font-family: var(--font-display);
+    font-size: 2.6rem;
+    color: var(--color-gold-soft);
+    position: absolute;
+    top: -10px;
+    left: 0;
+    font-weight: 700;
+    z-index: 0;
+  }
+  .step-card h3{ position: relative; font-size: 1.15rem; }
+  .step-card p{ position: relative; color: var(--color-ink-soft); font-size: 0.95rem; }
+
+  .stats-bar{
+    margin-top: var(--space-8);
+    background: var(--color-ink);
+    border-radius: var(--radius-lg);
+    padding: var(--space-6);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-4);
+    color: var(--color-cream);
+  }
+  .stat{ text-align: center; }
+  .stat strong{
+    display: block;
+    font-family: var(--font-display);
+    font-size: clamp(1.8rem, 1.5rem + 1vw, 2.5rem);
+    color: var(--color-gold-soft);
+  }
+  .stat span{ font-size: 0.85rem; opacity: 0.85; }
+
+  /* ===== TESTIMONIALS ===== */
+  .testimonial-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-5);
+  }
+  .testimonial-card{
+    background: var(--color-white);
+    border-radius: var(--radius-md);
+    padding: var(--space-5);
+    box-shadow: var(--shadow-soft);
+    transition: transform var(--dur-med) var(--ease);
+  }
+  .testimonial-card:hover{ transform: translateY(-6px) rotate(-0.4deg); }
+  .stars{ color: var(--color-gold); letter-spacing: 2px; margin-bottom: var(--space-3); font-size: 0.9rem; }
+  .testimonial-card p.quote{
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 1.05rem;
+    color: var(--color-ink);
+  }
+  .testimonial-person{
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    margin-top: var(--space-4);
+  }
+  .testimonial-person strong{ display: block; font-size: 0.95rem; }
+  .testimonial-person span{ font-size: 0.82rem; color: var(--color-ink-soft); }
+
+  /* ===== CONTACT ===== */
+  .contact-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-8);
+    align-items: start;
+  }
+  .contact-info h2{ font-size: clamp(1.9rem, 1.5rem + 1.6vw, 2.6rem); }
+  .contact-method{
+    display: flex;
+    gap: var(--space-3);
+    align-items: center;
+    background: var(--color-white);
+    padding: var(--space-4);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-soft);
+    text-decoration: none;
+    color: var(--color-ink);
+    margin-bottom: var(--space-3);
+    transition: transform var(--dur-fast) var(--ease);
+  }
+  .contact-method:hover{ transform: translateX(6px); }
+  .contact-method .icon{
+    width: 46px; height: 46px;
+    border-radius: 50%;
+    background: var(--color-terracotta-dark);
+    color: var(--color-cream);
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+  }
+  .contact-method strong{ display: block; font-size: 1.05rem; }
+  .contact-method span{ font-size: 0.85rem; color: var(--color-ink-soft); }
+
+  .contact-form{
+    background: var(--color-white);
+    border-radius: var(--radius-lg);
+    padding: var(--space-6);
+    box-shadow: var(--shadow-strong);
+  }
+  .form-row{ margin-bottom: var(--space-4); }
+  .form-row label{
+    display: block;
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-bottom: var(--space-2);
+  }
+  .form-row input, .form-row textarea, .form-row select{
+    width: 100%;
+    padding: var(--space-3);
+    border-radius: var(--radius-sm);
+    border: 1.5px solid rgba(44,24,16,0.18);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    background: var(--color-cream);
+    color: var(--color-ink);
+  }
+  .form-row input:focus, .form-row textarea:focus, .form-row select:focus{
+    border-color: var(--color-terracotta);
+  }
+  .form-two{ display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); }
+
+  /* ===== FINAL CTA ===== */
+  .final-cta{
+    background: linear-gradient(155deg, var(--color-terracotta) 0%, var(--color-terracotta-dark) 100%);
+    color: var(--color-cream);
+    border-radius: var(--radius-lg);
+    padding: var(--space-7) var(--space-6);
+    text-align: center;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+  }
+  .final-cta h2{ color: var(--color-cream); font-size: clamp(1.8rem, 1.4rem + 1.6vw, 2.6rem); }
+  .final-cta p{ color: rgba(251,242,228,0.9); font-size: 1.1rem; max-width: 50ch; margin: 0 auto var(--space-5); }
+  .final-cta .btn-primary{ background: var(--color-ink); }
+  .final-cta .btn-ghost{ color: var(--color-cream); border-color: rgba(251,242,228,0.5); }
+  .final-cta .btn-ghost:hover{ border-color: var(--color-cream); }
+  .final-cta-actions{ display: flex; gap: var(--space-3); justify-content: center; flex-wrap: wrap; }
+
+  /* ===== FOOTER ===== */
+  footer{
+    background: var(--color-ink);
+    color: rgba(251,242,228,0.75);
+    padding: var(--space-7) 0 var(--space-5);
+  }
+  .footer-grid{
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: var(--space-6);
+    margin-bottom: var(--space-6);
+  }
+  .footer-grid h4{ color: var(--color-cream); font-size: 1rem; font-family: var(--font-body); font-weight: 700; }
+  .footer-brand{ display: flex; align-items: center; gap: var(--space-2); color: var(--color-cream); font-family: var(--font-display); font-size: 1.2rem; margin-bottom: var(--space-3); }
+  .footer-links{ list-style: none; padding: 0; margin: 0; display: grid; gap: var(--space-2); }
+  .footer-links a{ color: rgba(251,242,228,0.75); text-decoration: none; }
+  .footer-links a:hover{ color: var(--color-gold-soft); }
+  .footer-bottom{
+    border-top: 1px solid rgba(251,242,228,0.15);
+    padding-top: var(--space-4);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    font-size: 0.85rem;
+  }
+  .footer-bottom a{ color: rgba(251,242,228,0.75); }
+
+  /* ===== REVEAL ANIMATIONS ===== */
+  .reveal{
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.6s var(--ease), transform 0.6s var(--ease);
+  }
+  .reveal.is-visible{ opacity: 1; transform: translateY(0); }
+
+  @media (prefers-reduced-motion: reduce){
+    *, *::before, *::after{
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+    .reveal{ opacity: 1; transform: none; }
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 980px){
+    .hero-grid{ grid-template-columns: 1fr; }
+    .hero-card{ max-width: 480px; }
+    .story-grid{ grid-template-columns: 1fr; }
+    .story-visual{ aspect-ratio: 16/9; max-width: 560px; }
+    .programs-grid{ grid-template-columns: repeat(2, 1fr); }
+    .method-grid{ grid-template-columns: repeat(2, 1fr); }
+    .stats-bar{ grid-template-columns: repeat(2, 1fr); }
+    .testimonial-grid{ grid-template-columns: 1fr; }
+    .contact-grid{ grid-template-columns: 1fr; }
+    .footer-grid{ grid-template-columns: 1fr 1fr; }
+  }
+
+  @media (max-width: 720px){
+    .nav-links{
+      position: fixed;
+      top: 0;
+      right: 0;
+      height: 100vh;
+      width: min(78vw, 320px);
+      background: var(--color-white);
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: flex-start;
+      padding: var(--space-8) var(--space-5);
+      gap: var(--space-5);
+      box-shadow: var(--shadow-strong);
+      transform: translateX(100%);
+      transition: transform var(--dur-med) var(--ease);
+      z-index: 400;
+    }
+    .nav-links.is-open{ transform: translateX(0); }
+    .hamburger{ display: block; z-index: 450; }
+    .nav-cta{ margin-top: var(--space-3); }
+    .programs-grid{ grid-template-columns: 1fr; }
+    .method-grid{ grid-template-columns: 1fr; }
+    .stats-bar{ grid-template-columns: 1fr 1fr; }
+    .form-two{ grid-template-columns: 1fr; }
+    .footer-grid{ grid-template-columns: 1fr; }
+    .footer-bottom{ flex-direction: column; }
+  }
+
+  .nav-scrim{
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(44,24,16,0.4);
+    z-index: 350;
+  }
+  .nav-scrim.is-open{ display: block; }
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<header class="site-header" id="site-header">
+  <div class="container nav-inner">
+    <a href="#main" class="wordmark">
+      <span class="monogram" aria-hidden="true">RA</span>
+      Raquel Alonso Tutoring
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#story">Story</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#method">Method</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="tel:+12029996426" class="nav-cta">(202) 999-6426</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="nav-scrim" id="nav-scrim"></div>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-tiles" aria-hidden="true"></div>
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow reveal">Bethesda, Maryland · Est. Trust Since 2003</p>
+        <h1 class="reveal">Spanish fluency once trusted by <em>diplomats</em>, now taught with warmth to your family</h1>
+        <p class="hero-sub reveal">Raquel Alonso spent 20+ years preparing U.S. government officials to speak, negotiate, and connect in Spanish. Today she brings that same rigor — and a great deal more warmth — to children, adults, and professionals across Bethesda.</p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="tel:+12029996426">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.2c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1L6.6 10.8z" fill="currentColor"/></svg>
+            Call (202) 999-6426
+          </a>
+          <a class="btn btn-ghost" href="#programs">Explore Programs</a>
+        </div>
+        <div class="hero-trust reveal">
+          <div><strong>20+</strong><span>Years teaching experience</span></div>
+          <div><strong>5–75</strong><span>Ages taught, comfortably</span></div>
+          <div><strong>1:1</strong><span>Fully personalized lessons</span></div>
+        </div>
+      </div>
+      <div class="hero-card reveal">
+        <h3>Why families &amp; professionals choose Raquel</h3>
+        <p class="hero-quote">&ldquo;She taught me to negotiate in Spanish before a posting abroad — now she's teaching my kids their colors and animals. Same care, every time.&rdquo;</p>
+        <div class="hero-card-name">
+          <div class="avatar avatar-1" aria-hidden="true">M</div>
+          <div>
+            <strong>Margaret T.</strong>
+            <span>Foreign Service Officer &amp; parent</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story">
+    <div class="container story-grid">
+      <div class="story-visual reveal">
+        <div class="motif" aria-hidden="true"></div>
+        <div class="badge">
+          <strong>20+ Years</strong>
+          <span>Teaching Spanish to government officials, diplomats, and their families</span>
+        </div>
+      </div>
+      <div class="story-body">
+        <p class="eyebrow reveal">Her Story</p>
+        <h2 class="reveal">From briefing rooms to kitchen tables</h2>
+        <p class="reveal">Raquel Alonso built her career teaching Spanish to U.S. government officials preparing for posts across Latin America and Spain — where fluency wasn't optional and cultural nuance mattered as much as grammar. For two decades, she coached diplomats, foreign service officers, and policy staff to speak with confidence in rooms where every word counted.</p>
+        <p class="reveal">She now teaches that same course correction, patience, and precision to Bethesda families, students, and career changers — proof that the same method that prepares someone for an embassy posting can just as easily help a third-grader fall in love with the language, or a retiree finally learn the Spanish they always meant to.</p>
+        <ul class="story-list reveal">
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Former instructor for U.S. government language programs
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Curriculum built around the learner, never a textbook
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Comfortable teaching age 5 through 75, in-person or online
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section id="programs" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal">Programs</p>
+        <h2 class="reveal">One teacher, every stage of the journey</h2>
+        <p class="reveal">Lessons are built individually — no two students follow the same plan. Here's how that typically looks by stage of life.</p>
+      </div>
+      <div class="programs-grid">
+        <div class="program-card reveal">
+          <div class="program-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 3l9 4.5-9 4.5-9-4.5L12 3z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M6 10v5c0 1.5 3 3 6 3s6-1.5 6-3v-5" stroke="currentColor" stroke-width="1.8"/></svg>
+          </div>
+          <span class="program-tag">Ages 5–11</span>
+          <h3>Young Learners</h3>
+          <p>Playful, song- and story-driven immersion that builds vocabulary and confidence before it ever feels like homework.</p>
+        </div>
+        <div class="program-card reveal">
+          <div class="program-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 19.5V6a2 2 0 012-2h13v14" stroke="currentColor" stroke-width="1.8"/><path d="M4 19.5A2.5 2.5 0 016.5 17H19" stroke="currentColor" stroke-width="1.8"/></svg>
+          </div>
+          <span class="program-tag">Ages 12–18</span>
+          <h3>Teens &amp; Test Prep</h3>
+          <p>Conversational fluency alongside AP and school-exam support, taught by someone who has coached far higher-stakes exams.</p>
+        </div>
+        <div class="program-card reveal">
+          <div class="program-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.4" stroke="currentColor" stroke-width="1.8"/><path d="M5 20c0-3.5 3-6 7-6s7 2.5 7 6" stroke="currentColor" stroke-width="1.8"/></svg>
+          </div>
+          <span class="program-tag">Adults</span>
+          <h3>Adults &amp; Professionals</h3>
+          <p>Travel-ready conversation, career Spanish, or long-postponed fluency goals, paced entirely around your schedule.</p>
+        </div>
+        <div class="program-card reveal">
+          <div class="program-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.6-4.8 2.6.9-5.4-3.9-3.8 5.4-.8L12 2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <span class="program-tag">Specialized</span>
+          <h3>Government &amp; Diplomatic</h3>
+          <p>Discreet, high-level preparation for postings, negotiations, and cultural briefings — Raquel's original specialty.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section id="method">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal">Method</p>
+        <h2 class="reveal">What working together looks like</h2>
+        <p class="reveal">The same four-step approach Raquel used to prepare officials for postings abroad, adapted for every learner.</p>
+      </div>
+      <div class="method-grid">
+        <div class="step-card reveal">
+          <h3>Free Consultation</h3>
+          <p>A 20-minute call or visit to hear your goals, timeline, and comfort level — no pressure, no obligation.</p>
+        </div>
+        <div class="step-card reveal">
+          <h3>A Plan Built for You</h3>
+          <p>Raquel designs a curriculum around your age, pace, and purpose — conversational, academic, or professional.</p>
+        </div>
+        <div class="step-card reveal">
+          <h3>Immersive Practice</h3>
+          <p>Lessons emphasize real conversation from day one, in-person in Bethesda or over video, on a schedule that fits your life.</p>
+        </div>
+        <div class="step-card reveal">
+          <h3>Milestones You Can Feel</h3>
+          <p>Regular check-ins mark real progress — a full conversation, a passed exam, a confident trip abroad.</p>
+        </div>
+      </div>
+
+      <div class="stats-bar reveal">
+        <div class="stat"><strong data-count="20" data-suffix="+">0</strong><span>Years of teaching experience</span></div>
+        <div class="stat"><strong data-count="75" data-suffix="">0</strong><span>Oldest active student's age</span></div>
+        <div class="stat"><strong data-count="5" data-suffix="">0</strong><span>Youngest active student's age</span></div>
+        <div class="stat"><strong data-count="100" data-suffix="%">0</strong><span>Lessons personalized, no set curriculum</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal">Testimonials</p>
+        <h2 class="reveal">What students &amp; parents say</h2>
+      </div>
+      <div class="testimonial-grid">
+        <article class="testimonial-card reveal">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p class="quote">"My son went from refusing to say a single Spanish word to correcting my pronunciation at dinner. Raquel makes it feel like play, not a lesson."</p>
+          <div class="testimonial-person">
+            <div class="avatar avatar-2" aria-hidden="true">D</div>
+            <div><strong>David R.</strong><span>Parent of two, Bethesda</span></div>
+          </div>
+        </article>
+        <article class="testimonial-card reveal">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p class="quote">"I'd tried apps for years. Two months with Raquel and I finally held a real conversation with my in-laws in Madrid. Worth every session."</p>
+          <div class="testimonial-person">
+            <div class="avatar avatar-3" aria-hidden="true">E</div>
+            <div><strong>Elena K.</strong><span>Adult learner</span></div>
+          </div>
+        </article>
+        <article class="testimonial-card reveal">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p class="quote">"Raquel prepared me for a posting where fluency genuinely mattered. Years later she taught my daughter her first Spanish words. Rare to trust one teacher that much."</p>
+          <div class="testimonial-person">
+            <div class="avatar avatar-1" aria-hidden="true">M</div>
+            <div><strong>Margaret T.</strong><span>Foreign Service Officer</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <p class="eyebrow reveal">Get In Touch</p>
+        <h2 class="reveal">Let's find the right fit for your family</h2>
+        <p class="reveal" style="color: var(--color-ink-soft); font-size: 1.05rem;">Based in Bethesda, MD, with lessons available in person or online. Reach out by phone or send a note below — Raquel typically replies within a day.</p>
+
+        <a href="tel:+12029996426" class="contact-method reveal">
+          <span class="icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.2c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1L6.6 10.8z" fill="currentColor"/></svg>
+          </span>
+          <span>
+            <strong>(202) 999-6426</strong>
+            <span>Call or text anytime</span>
+          </span>
+        </a>
+        <div class="contact-method reveal">
+          <span class="icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0112 2a7 7 0 017 7.5C19 14.9 12 21 12 21z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9.5" r="2.3" stroke="currentColor" stroke-width="1.8"/></svg>
+          </span>
+          <span>
+            <strong>Bethesda, Maryland</strong>
+            <span>In-person &amp; online lessons available</span>
+          </span>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" action="mailto:hello@raquelalonsotutoring.com" method="post" enctype="text/plain" aria-label="Lesson inquiry form">
+        <h3 style="margin-bottom: var(--space-4);">Request a free consultation</h3>
+        <div class="form-two">
+          <div class="form-row">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+          </div>
+          <div class="form-row">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel">
+          </div>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+        <div class="form-row">
+          <label for="track">Who are the lessons for?</label>
+          <select id="track" name="track">
+            <option>Young learner (ages 5–11)</option>
+            <option>Teen / test prep</option>
+            <option>Adult / professional</option>
+            <option>Government / diplomatic</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="message">Tell Raquel a bit about your goals</label>
+          <textarea id="message" name="message" rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Send Inquiry</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section>
+    <div class="container">
+      <div class="final-cta reveal">
+        <h2>Ready to start speaking Spanish with confidence?</h2>
+        <p>Whether it's your child's first Spanish word or your own long-postponed fluency goal, Raquel will meet you exactly where you are.</p>
+        <div class="final-cta-actions">
+          <a class="btn btn-primary" href="tel:+12029996426">Call (202) 999-6426</a>
+          <a class="btn btn-ghost" href="#contact">Send a Message</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="monogram" aria-hidden="true" style="width:36px;height:36px;font-size:0.85rem;">RA</span>
+          Raquel Alonso Tutoring
+        </div>
+        <p style="max-width: 34ch; font-size: 0.92rem;">Private Spanish lessons in Bethesda, MD for children, adults, and professionals — taught by a 20+ year instructor of U.S. government officials.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="#story">Her Story</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#method">Method</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+12029996426">(202) 999-6426</a></li>
+          <li><a href="mailto:hello@raquelalonsotutoring.com">hello@raquelalonsotutoring.com</a></li>
+          <li>Bethesda, Maryland</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Raquel Alonso Tutoring. All rights reserved.</span>
+      <span>Website mockup by Kiran Sen &middot; kirans0615@gmail.com</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  var header = document.getElementById('site-header');
+  var onScroll = function(){
+    header.classList.toggle('is-scrolled', window.scrollY > 12);
+  };
+  document.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  var hamburger = document.getElementById('hamburger');
+  var navLinks = document.getElementById('nav-links');
+  var scrim = document.getElementById('nav-scrim');
+
+  function closeMenu(){
+    hamburger.setAttribute('aria-expanded', 'false');
+    navLinks.classList.remove('is-open');
+    scrim.classList.remove('is-open');
+  }
+  function openMenu(){
+    hamburger.setAttribute('aria-expanded', 'true');
+    navLinks.classList.add('is-open');
+    scrim.classList.add('is-open');
+  }
+  hamburger.addEventListener('click', function(){
+    var expanded = hamburger.getAttribute('aria-expanded') === 'true';
+    expanded ? closeMenu() : openMenu();
+  });
+  scrim.addEventListener('click', closeMenu);
+  navLinks.querySelectorAll('a').forEach(function(link){
+    link.addEventListener('click', closeMenu);
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') closeMenu();
+  });
+
+  var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var revealEls = document.querySelectorAll('.reveal');
+  if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+    revealEls.forEach(function(el){ el.classList.add('is-visible'); });
+  } else {
+    var groups = {};
+    revealEls.forEach(function(el){
+      var section = el.closest('section') || document.body;
+      if (!groups[section] ) {}
+    });
+    var counters = new WeakMap();
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting){
+          var el = entry.target;
+          var parent = el.parentElement;
+          var siblings = Array.prototype.filter.call(parent.children, function(c){ return c.classList && c.classList.contains('reveal'); });
+          var idx = siblings.indexOf(el);
+          var delay = Math.max(0, idx) * 90;
+          setTimeout(function(){ el.classList.add('is-visible'); }, delay);
+          observer.unobserve(el);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(function(el){ observer.observe(el); });
+  }
+
+  // Animated stat counters
+  var statEls = document.querySelectorAll('.stat strong[data-count]');
+  if (statEls.length){
+    var animateCount = function(el){
+      var target = parseInt(el.getAttribute('data-count'), 10);
+      var suffix = el.getAttribute('data-suffix') || '';
+      if (prefersReducedMotion){
+        el.textContent = target + suffix;
+        return;
+      }
+      var start = null;
+      var duration = 1200;
+      function step(ts){
+        if (!start) start = ts;
+        var progress = Math.min((ts - start) / duration, 1);
+        var eased = 1 - Math.pow(1 - progress, 3);
+        el.textContent = Math.round(eased * target) + suffix;
+        if (progress < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    };
+    var statObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting){
+          animateCount(entry.target);
+          statObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.4 });
+    statEls.forEach(function(el){ statObserver.observe(el); });
+  }
+})();
+</script>
+</body>
+</html>
